@@ -1,0 +1,5 @@
+model,checkpoint,training,source
+mace,medium-mpa-0,MPtrj + sAlex,https://github.com/ACEsuit/mace-foundations
+chgnet,0.3.0,MPtrj,https://github.com/CederGroupHub/chgnet
+sevenn,7net-0_11Jul2024,MPtrj,https://github.com/MDIL-SNU/SevenNet/blob/main/sevenn/pretrained_potentials/SevenNet_0__11Jul2024/README.md
+omat,7net-omat,OMat24,https://github.com/MDIL-SNU/SevenNet/blob/main/docs/source/user_guide/pretrained.md#sevennet-omat

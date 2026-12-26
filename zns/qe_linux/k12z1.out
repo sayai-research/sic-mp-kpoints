@@ -1,0 +1,54 @@
+Program PWSCF v.6.7MaX (excerpt)
+Exchange-correlation= PBE
+unit-cell volume          =    2739.4942 (a.u.)^3
+number of atoms/cell      =           20
+number of electrons       =       180.00
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-09
+Exchange-correlation= PBE
+MD5 check sum: 7f56cabf9682ed8c977c2f7d0c5985c5
+MD5 check sum: 9d0fe39aa2a799ea84730884c9b010f4
+2 Sym. Ops. (no inversion) found
+number of k points=    74
+Check: negative core charge=   -0.000002
+iteration #  1     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.60193908 Ry
+iteration #  2     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.04530594 Ry
+iteration #  3     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.01894645 Ry
+iteration #  4     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00446740 Ry
+iteration #  5     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00469628 Ry
+iteration #  6     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00108197 Ry
+iteration #  7     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00039680 Ry
+iteration #  8     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00011252 Ry
+iteration #  9     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00006888 Ry
+iteration # 10     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00002485 Ry
+iteration # 11     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00001069 Ry
+iteration # 12     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00000054 Ry
+iteration # 13     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00000011 Ry
+iteration # 14     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <          2.4E-09 Ry
+iteration # 15     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <       0.00000002 Ry
+iteration # 16     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <          7.1E-09 Ry
+iteration # 17     ecut=    45.00 Ry     beta= 0.50
+estimated scf accuracy    <          1.7E-09 Ry
+iteration # 18     ecut=    45.00 Ry     beta= 0.50
+!    total energy              =   -1693.95912165 Ry
+estimated scf accuracy    <          2.6E-10 Ry
+convergence has been achieved in  18 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO

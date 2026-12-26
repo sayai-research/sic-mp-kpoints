@@ -1,0 +1,125 @@
+{
+  "@module": "pymatgen.entries.computed_entries",
+  "@class": "ComputedStructureEntry",
+  "energy": -15.0593168,
+  "composition": {
+    "Si": 1.0,
+    "C": 1.0
+  },
+  "entry_id": "mp-8062-GGA",
+  "correction": 0.0,
+  "energy_adjustments": [],
+  "parameters": {
+    "potcar_spec": [
+      {
+        "titel": "PAW_PBE Si 05Jan2001",
+        "hash": "b2b0ea6feb62e7cde209616683b8f7f5"
+      },
+      {
+        "titel": "PAW_PBE C 08Apr2002",
+        "hash": "c0a8167dbb174fe492a3db7f5006c0f8"
+      }
+    ],
+    "is_hubbard": false,
+    "hubbards": {},
+    "run_type": "GGA"
+  },
+  "data": {
+    "oxide_type": "None",
+    "aspherical": true,
+    "last_updated": {
+      "@module": "datetime",
+      "@class": "datetime",
+      "string": "2020-11-12 10:23:52.941000"
+    },
+    "task_id": "mp-1792766",
+    "material_id": "mp-8062",
+    "oxidation_states": {
+      "Si": 4.0,
+      "C": -4.0
+    },
+    "run_type": "GGA"
+  },
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0,
+    "lattice": {
+      "matrix": [
+        [
+          0.0,
+          2.18978,
+          2.18978
+        ],
+        [
+          2.18978,
+          0.0,
+          2.18978
+        ],
+        [
+          2.18978,
+          2.18978,
+          0.0
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 3.0968165746,
+      "b": 3.0968165746,
+      "c": 3.0968165746,
+      "alpha": 60.0,
+      "beta": 60.0,
+      "gamma": 60.0,
+      "volume": 21.000587784
+    },
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Si",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "xyz": [
+          1.09489,
+          1.09489,
+          1.09489
+        ],
+        "label": "Si",
+        "properties": {
+          "magmom": 0.0
+        }
+      },
+      {
+        "species": [
+          {
+            "element": "C",
+            "occu": 1
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "label": "C",
+        "properties": {
+          "magmom": 0.0
+        }
+      }
+    ]
+  }
+}

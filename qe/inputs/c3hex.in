@@ -1,0 +1,28 @@
+&CONTROL
+ calculation='scf', prefix='c3hex', pseudo_dir='./pseudo',
+ outdir='./work', disk_io='none', verbosity='low'
+/
+&SYSTEM
+ ibrav=0, nat=6, ntyp=2, ecutwfc=45, ecutrho=360,
+ occupations='fixed', input_dft='PBE'
+/
+&ELECTRONS
+ conv_thr=1.d-10, electron_maxstep=100, mixing_beta=0.5,
+ startingwfc='atomic'
+/
+ATOMIC_SPECIES
+Si 28.085 Si.pbe-n-rrkjus_psl.1.0.0.UPF
+C  12.011 C.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+3.0968165746155822 0 0
+-1.5484082873077911 2.6819218244778016 0
+0 0 7.5856204348018048
+ATOMIC_POSITIONS crystal
+Si 0 0 0
+Si 0.33333333333333331 0.66666666666666663 0.33333333333333331
+Si 0.66666666666666663 0.33333333333333331 0.66666666666666663
+C 0 0 0.25
+C 0.33333333333333331 0.66666666666666663 0.58333333333333337
+C 0.66666666666666663 0.33333333333333331 0.91666666666666663
+K_POINTS automatic
+12 12 8 0 0 0

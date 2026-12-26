@@ -1,0 +1,16 @@
+{
+  "Si": {
+    "filename": "Si.pbe-n-rrkjus_psl.1.0.0.UPF",
+    "md5": "0b0bb1205258b0d07b9f9672cf965d36",
+    "pseudopotential": "100US",
+    "cutoff_wfc": 30.0,
+    "cutoff_rho": 240.0
+  },
+  "C": {
+    "filename": "C.pbe-n-kjpaw_psl.1.0.0.UPF",
+    "md5": "5d2aebdfa2cae82b50a7e79e9516da0f",
+    "pseudopotential": "100PAW",
+    "cutoff_wfc": 45.0,
+    "cutoff_rho": 360.0
+  }
+}

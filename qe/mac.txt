@@ -1,0 +1,748 @@
+### ab08
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    52
+k(    1) = (   0.0000000   0.0000000   0.0305696), wk =   0.0156250
+k(    2) = (   0.0000000   0.0000000   0.0917089), wk =   0.0156250
+k(    3) = (   0.0000000   0.1443376   0.0407595), wk =   0.0312500
+k(    4) = (   0.0000000   0.1443376   0.1018988), wk =   0.0312500
+k(    5) = (   0.0000000   0.1443376  -0.0815190), wk =   0.0312500
+k(    6) = (   0.0000000   0.1443376  -0.0203798), wk =   0.0312500
+k(    7) = (   0.0000000   0.2886751   0.0509494), wk =   0.0468750
+k(    8) = (   0.0000000   0.2886751   0.1120886), wk =   0.0468750
+k(    9) = (   0.0000000   0.2886751  -0.0713291), wk =   0.0468750
+k(   10) = (   0.0000000   0.2886751  -0.0101899), wk =   0.0468750
+k(   11) = (   0.0000000   0.4330127   0.0611393), wk =   0.0312500
+k(   12) = (   0.0000000   0.4330127   0.1222785), wk =   0.0312500
+k(   13) = (   0.0000000   0.4330127  -0.0611393), wk =   0.0312500
+k(   14) = (   0.0000000   0.4330127   0.0000000), wk =   0.0312500
+k(   15) = (   0.0000000  -0.5773503  -0.0101899), wk =   0.0468750
+k(   16) = (   0.0000000  -0.5773503   0.0509494), wk =   0.0468750
+k(   17) = (   0.1250000   0.0721688   0.0509494), wk =   0.0156250
+k(   18) = (   0.1250000   0.0721688   0.1120886), wk =   0.0156250
+k(   19) = (   0.1250000   0.0721688  -0.0713291), wk =   0.0156250
+k(   20) = (   0.1250000   0.0721688  -0.0101899), wk =   0.0156250
+k(   21) = (   0.1250000   0.2165064   0.0611393), wk =   0.0625000
+k(   22) = (   0.1250000   0.2165064   0.1222785), wk =   0.0312500
+k(   23) = (   0.1250000   0.2165064   0.0000000), wk =   0.0312500
+k(   24) = (   0.1250000   0.3608439   0.0713291), wk =   0.0312500
+k(   25) = (   0.1250000   0.3608439   0.1324684), wk =   0.0312500
+k(   26) = (   0.1250000   0.3608439  -0.0509494), wk =   0.0312500
+k(   27) = (   0.1250000   0.3608439   0.0101899), wk =   0.0312500
+k(   28) = (   0.1250000   0.5051815   0.0815190), wk =   0.0625000
+k(   29) = (   0.1250000   0.5051815   0.1426583), wk =   0.0625000
+k(   30) = (   0.1250000   0.5051815  -0.0407595), wk =   0.0625000
+k(   31) = (   0.1250000   0.5051815   0.0203798), wk =   0.0625000
+k(   32) = (   0.1250000  -0.5051815   0.0101899), wk =   0.0312500
+k(   33) = (   0.1250000  -0.5051815   0.0713291), wk =   0.0312500
+k(   34) = (   0.1250000  -0.5051815  -0.1120886), wk =   0.0312500
+k(   35) = (   0.1250000  -0.5051815  -0.0509494), wk =   0.0312500
+k(   36) = (   0.1250000  -0.3608439   0.0203798), wk =   0.0625000
+k(   37) = (   0.1250000  -0.3608439   0.0815190), wk =   0.0625000
+k(   38) = (   0.1250000  -0.3608439  -0.1018988), wk =   0.0625000
+k(   39) = (   0.1250000  -0.3608439  -0.0407595), wk =   0.0625000
+k(   40) = (   0.1250000  -0.2165064   0.0305696), wk =   0.0312500
+k(   41) = (   0.1250000  -0.2165064   0.0917089), wk =   0.0312500
+k(   42) = (   0.2500000   0.4330127   0.0917089), wk =   0.0937500
+k(   43) = (   0.2500000   0.4330127  -0.0305696), wk =   0.0937500
+k(   44) = (   0.2500000   0.5773503   0.1018988), wk =   0.0625000
+k(   45) = (   0.2500000   0.5773503   0.1630380), wk =   0.0312500
+k(   46) = (   0.2500000   0.5773503   0.0407595), wk =   0.0312500
+k(   47) = (   0.3750000   0.2165064   0.0917089), wk =   0.0156250
+k(   48) = (   0.3750000   0.2165064   0.1528482), wk =   0.0156250
+k(   49) = (   0.3750000   0.2165064  -0.0305696), wk =   0.0156250
+k(   50) = (   0.3750000   0.2165064   0.0305696), wk =   0.0156250
+k(   51) = (   0.3750000   0.5051815   0.1120886), wk =   0.0312500
+k(   52) = (   0.3750000   0.5051815   0.1732279), wk =   0.0312500
+!    total energy              =    -149.46574788 Ry
+estimated scf accuracy    <          3.1E-11 Ry
+convergence has been achieved in  28 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### ax08
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    20
+k(    1) = (   0.0000000   0.0000000   0.0152848), wk =   0.0312500
+k(    2) = (   0.0000000   0.0000000   0.0458544), wk =   0.0312500
+k(    3) = (   0.0000000   0.0000000   0.0764241), wk =   0.0312500
+k(    4) = (   0.0000000   0.0000000   0.1069937), wk =   0.0312500
+k(    5) = (   0.0000000   0.2886751   0.0356646), wk =   0.0937500
+k(    6) = (   0.0000000   0.2886751   0.0662342), wk =   0.0937500
+k(    7) = (   0.0000000   0.2886751   0.0968038), wk =   0.0937500
+k(    8) = (   0.0000000   0.2886751   0.1273735), wk =   0.0937500
+k(    9) = (   0.0000000   0.2886751  -0.0866140), wk =   0.0937500
+k(   10) = (   0.0000000   0.2886751  -0.0560443), wk =   0.0937500
+k(   11) = (   0.0000000   0.2886751  -0.0254747), wk =   0.0937500
+k(   12) = (   0.0000000   0.2886751   0.0050949), wk =   0.0937500
+k(   13) = (   0.0000000  -0.5773503  -0.0254747), wk =   0.0937500
+k(   14) = (   0.0000000  -0.5773503   0.0050949), wk =   0.0937500
+k(   15) = (   0.0000000  -0.5773503   0.0356646), wk =   0.0937500
+k(   16) = (   0.0000000  -0.5773503   0.0662342), wk =   0.0937500
+k(   17) = (   0.2500000   0.4330127   0.0764241), wk =   0.1875000
+k(   18) = (   0.2500000   0.4330127   0.1069937), wk =   0.1875000
+k(   19) = (   0.2500000   0.4330127  -0.0458544), wk =   0.1875000
+k(   20) = (   0.2500000   0.4330127  -0.0152848), wk =   0.1875000
+!    total energy              =    -149.44269787 Ry
+estimated scf accuracy    <          4.3E-11 Ry
+convergence has been achieved in  24 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### c3hex
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     425.1570 (a.u.)^3
+number of atoms/cell      =            6
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=   131
+!    total energy              =     -89.67934106 Ry
+estimated scf accuracy    <          2.3E-11 Ry
+convergence has been achieved in  21 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### coarse
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =    1558.1498 (a.u.)^3
+number of atoms/cell      =           22
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    10
+k(    1) = (   0.0000000   0.0000000   0.0139412), wk =   0.0625000
+k(    2) = (   0.0000000   0.0000000   0.0418235), wk =   0.0625000
+k(    3) = (   0.0000000   0.2886751   0.0232353), wk =   0.1875000
+k(    4) = (   0.0000000   0.2886751   0.0511176), wk =   0.1875000
+k(    5) = (   0.0000000   0.2886751  -0.0325294), wk =   0.1875000
+k(    6) = (   0.0000000   0.2886751  -0.0046471), wk =   0.1875000
+k(    7) = (   0.0000000  -0.5773503  -0.0046471), wk =   0.1875000
+k(    8) = (   0.0000000  -0.5773503   0.0232353), wk =   0.1875000
+k(    9) = (   0.2500000   0.4330127   0.0418235), wk =   0.3750000
+k(   10) = (   0.2500000   0.4330127  -0.0139412), wk =   0.3750000
+!    total energy              =    -328.77425316 Ry
+estimated scf accuracy    <          7.8E-11 Ry
+convergence has been achieved in  22 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### fine
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =    1558.1498 (a.u.)^3
+number of atoms/cell      =           22
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    79
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0069444
+k(    2) = (   0.0000000   0.0000000  -0.0557647), wk =   0.0069444
+k(    3) = (   0.0000000   0.0962250   0.0030980), wk =   0.0277778
+k(    4) = (   0.0000000   0.0962250  -0.0526666), wk =   0.0277778
+k(    5) = (   0.0000000   0.1924501   0.0061961), wk =   0.0277778
+k(    6) = (   0.0000000   0.1924501  -0.0495686), wk =   0.0277778
+k(    7) = (   0.0000000   0.2886751   0.0092941), wk =   0.0277778
+k(    8) = (   0.0000000   0.2886751  -0.0464706), wk =   0.0277778
+k(    9) = (   0.0000000   0.3849002   0.0123922), wk =   0.0277778
+k(   10) = (   0.0000000   0.3849002  -0.0433725), wk =   0.0277778
+k(   11) = (   0.0000000   0.4811252   0.0154902), wk =   0.0277778
+k(   12) = (   0.0000000   0.4811252  -0.0402745), wk =   0.0277778
+k(   13) = (   0.0000000  -0.5773503  -0.0185882), wk =   0.0208333
+k(   14) = (   0.0000000  -0.5773503  -0.0743529), wk =   0.0208333
+k(   15) = (   0.0833333   0.0481125   0.0061961), wk =   0.0138889
+k(   16) = (   0.0833333   0.0481125  -0.0495686), wk =   0.0138889
+k(   17) = (   0.0833333   0.1443376   0.0092941), wk =   0.0277778
+k(   18) = (   0.0833333   0.1443376  -0.0464706), wk =   0.0277778
+k(   19) = (   0.0833333   0.2405626   0.0123922), wk =   0.0277778
+k(   20) = (   0.0833333   0.2405626  -0.0433725), wk =   0.0277778
+k(   21) = (   0.0833333   0.3367877   0.0154902), wk =   0.0277778
+k(   22) = (   0.0833333   0.3367877  -0.0402745), wk =   0.0277778
+k(   23) = (   0.0833333   0.4330127   0.0185882), wk =   0.0277778
+k(   24) = (   0.0833333   0.4330127  -0.0371765), wk =   0.0277778
+k(   25) = (   0.0833333   0.5292377   0.0216863), wk =   0.0555556
+k(   26) = (   0.0833333   0.5292377  -0.0340784), wk =   0.0555556
+k(   27) = (   0.0833333  -0.5292377  -0.0123922), wk =   0.0277778
+k(   28) = (   0.0833333  -0.5292377  -0.0681568), wk =   0.0277778
+k(   29) = (   0.0833333  -0.4330127  -0.0092941), wk =   0.0277778
+k(   30) = (   0.0833333  -0.4330127  -0.0650588), wk =   0.0277778
+k(   31) = (   0.0833333  -0.3367877  -0.0061961), wk =   0.0277778
+k(   32) = (   0.0833333  -0.3367877  -0.0619608), wk =   0.0277778
+k(   33) = (   0.0833333  -0.2405626  -0.0030980), wk =   0.0277778
+k(   34) = (   0.0833333  -0.2405626  -0.0588627), wk =   0.0277778
+k(   35) = (   0.0833333  -0.1443376  -0.0000000), wk =   0.0138889
+k(   36) = (   0.0833333  -0.1443376  -0.0557647), wk =   0.0138889
+k(   37) = (   0.1666667   0.0962250   0.0123922), wk =   0.0138889
+k(   38) = (   0.1666667   0.0962250  -0.0433725), wk =   0.0138889
+k(   39) = (   0.1666667   0.1924501   0.0154902), wk =   0.0277778
+k(   40) = (   0.1666667   0.1924501  -0.0402745), wk =   0.0277778
+k(   41) = (   0.1666667   0.2886751   0.0185882), wk =   0.0277778
+k(   42) = (   0.1666667   0.2886751  -0.0371765), wk =   0.0277778
+k(   43) = (   0.1666667   0.3849002   0.0216863), wk =   0.0277778
+k(   44) = (   0.1666667   0.3849002  -0.0340784), wk =   0.0277778
+k(   45) = (   0.1666667   0.4811252   0.0247843), wk =   0.0555556
+k(   46) = (   0.1666667   0.4811252  -0.0309804), wk =   0.0555556
+k(   47) = (   0.1666667   0.5773503   0.0278823), wk =   0.0277778
+k(   48) = (   0.1666667   0.5773503  -0.0278823), wk =   0.0277778
+k(   49) = (   0.1666667  -0.4811252  -0.0061961), wk =   0.0277778
+k(   50) = (   0.1666667  -0.4811252  -0.0619608), wk =   0.0277778
+k(   51) = (   0.1666667  -0.3849002  -0.0030980), wk =   0.0277778
+k(   52) = (   0.1666667  -0.3849002  -0.0588627), wk =   0.0277778
+k(   53) = (   0.1666667  -0.2886751  -0.0000000), wk =   0.0138889
+k(   54) = (   0.1666667  -0.2886751  -0.0557647), wk =   0.0138889
+k(   55) = (   0.2500000   0.1443376   0.0185882), wk =   0.0138889
+k(   56) = (   0.2500000   0.1443376  -0.0371765), wk =   0.0138889
+k(   57) = (   0.2500000   0.2405626   0.0216863), wk =   0.0277778
+k(   58) = (   0.2500000   0.2405626  -0.0340784), wk =   0.0277778
+k(   59) = (   0.2500000   0.3367877   0.0247843), wk =   0.0277778
+k(   60) = (   0.2500000   0.3367877  -0.0309804), wk =   0.0277778
+k(   61) = (   0.2500000   0.4330127   0.0278823), wk =   0.0555556
+k(   62) = (   0.2500000   0.5292377   0.0309804), wk =   0.0277778
+k(   63) = (   0.2500000   0.5292377  -0.0247843), wk =   0.0277778
+k(   64) = (   0.2500000   0.6254628   0.0340784), wk =   0.0277778
+k(   65) = (   0.2500000   0.6254628  -0.0216863), wk =   0.0277778
+k(   66) = (   0.2500000  -0.4330127  -0.0000000), wk =   0.0138889
+k(   67) = (   0.2500000  -0.4330127  -0.0557647), wk =   0.0138889
+k(   68) = (   0.3333333   0.1924501   0.0247843), wk =   0.0138889
+k(   69) = (   0.3333333   0.1924501  -0.0309804), wk =   0.0138889
+k(   70) = (   0.3333333   0.2886751   0.0278823), wk =   0.0277778
+k(   71) = (   0.3333333   0.2886751  -0.0278823), wk =   0.0277778
+k(   72) = (   0.3333333   0.4811252   0.0340784), wk =   0.0277778
+k(   73) = (   0.3333333   0.4811252  -0.0216863), wk =   0.0277778
+k(   74) = (   0.3333333   0.5773503   0.0371765), wk =   0.0138889
+k(   75) = (   0.3333333   0.5773503  -0.0185882), wk =   0.0138889
+k(   76) = (   0.4166667   0.2405626   0.0309804), wk =   0.0138889
+k(   77) = (   0.4166667   0.2405626  -0.0247843), wk =   0.0138889
+k(   78) = (   0.4166667   0.4330127   0.0371765), wk =   0.0138889
+k(   79) = (   0.4166667   0.4330127  -0.0185882), wk =   0.0138889
+!    total energy              =    -328.82492965 Ry
+estimated scf accuracy    <          3.6E-11 Ry
+convergence has been achieved in  21 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h4k12
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     566.6115 (a.u.)^3
+number of atoms/cell      =            8
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    76
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0023148
+k(    2) = (   0.0000000   0.0000000   0.0509160), wk =   0.0046296
+k(    3) = (   0.0000000   0.0000000   0.1018320), wk =   0.0046296
+k(    4) = (   0.0000000   0.0000000  -0.1527479), wk =   0.0023148
+k(    5) = (   0.0000000   0.0962250   0.0000000), wk =   0.0138889
+k(    6) = (   0.0000000   0.0962250   0.0509160), wk =   0.0277778
+k(    7) = (   0.0000000   0.0962250   0.1018320), wk =   0.0277778
+k(    8) = (   0.0000000   0.0962250  -0.1527479), wk =   0.0138889
+k(    9) = (   0.0000000   0.1924501   0.0000000), wk =   0.0138889
+k(   10) = (   0.0000000   0.1924501   0.0509160), wk =   0.0277778
+k(   11) = (   0.0000000   0.1924501   0.1018320), wk =   0.0277778
+k(   12) = (   0.0000000   0.1924501  -0.1527479), wk =   0.0138889
+k(   13) = (   0.0000000   0.2886751   0.0000000), wk =   0.0138889
+k(   14) = (   0.0000000   0.2886751   0.0509160), wk =   0.0277778
+k(   15) = (   0.0000000   0.2886751   0.1018320), wk =   0.0277778
+k(   16) = (   0.0000000   0.2886751  -0.1527479), wk =   0.0138889
+k(   17) = (   0.0000000   0.3849002   0.0000000), wk =   0.0138889
+k(   18) = (   0.0000000   0.3849002   0.0509160), wk =   0.0277778
+k(   19) = (   0.0000000   0.3849002   0.1018320), wk =   0.0277778
+k(   20) = (   0.0000000   0.3849002  -0.1527479), wk =   0.0138889
+k(   21) = (   0.0000000   0.4811252   0.0000000), wk =   0.0138889
+k(   22) = (   0.0000000   0.4811252   0.0509160), wk =   0.0277778
+k(   23) = (   0.0000000   0.4811252   0.1018320), wk =   0.0277778
+k(   24) = (   0.0000000   0.4811252  -0.1527479), wk =   0.0138889
+k(   25) = (   0.0000000  -0.5773503   0.0000000), wk =   0.0069444
+k(   26) = (   0.0000000  -0.5773503   0.0509160), wk =   0.0138889
+k(   27) = (   0.0000000  -0.5773503   0.1018320), wk =   0.0138889
+k(   28) = (   0.0000000  -0.5773503  -0.1527479), wk =   0.0069444
+k(   29) = (   0.0833333   0.1443376   0.0000000), wk =   0.0138889
+k(   30) = (   0.0833333   0.1443376   0.0509160), wk =   0.0277778
+k(   31) = (   0.0833333   0.1443376   0.1018320), wk =   0.0277778
+k(   32) = (   0.0833333   0.1443376  -0.1527479), wk =   0.0138889
+k(   33) = (   0.0833333   0.2405626   0.0000000), wk =   0.0277778
+k(   34) = (   0.0833333   0.2405626   0.0509160), wk =   0.0555556
+k(   35) = (   0.0833333   0.2405626   0.1018320), wk =   0.0555556
+k(   36) = (   0.0833333   0.2405626  -0.1527479), wk =   0.0277778
+k(   37) = (   0.0833333   0.3367877   0.0000000), wk =   0.0277778
+k(   38) = (   0.0833333   0.3367877   0.0509160), wk =   0.0555556
+k(   39) = (   0.0833333   0.3367877   0.1018320), wk =   0.0555556
+k(   40) = (   0.0833333   0.3367877  -0.1527479), wk =   0.0277778
+k(   41) = (   0.0833333   0.4330127   0.0000000), wk =   0.0277778
+k(   42) = (   0.0833333   0.4330127   0.0509160), wk =   0.0555556
+k(   43) = (   0.0833333   0.4330127   0.1018320), wk =   0.0555556
+k(   44) = (   0.0833333   0.4330127  -0.1527479), wk =   0.0277778
+k(   45) = (   0.0833333   0.5292377   0.0000000), wk =   0.0277778
+k(   46) = (   0.0833333   0.5292377   0.0509160), wk =   0.0555556
+k(   47) = (   0.0833333   0.5292377   0.1018320), wk =   0.0555556
+k(   48) = (   0.0833333   0.5292377  -0.1527479), wk =   0.0277778
+k(   49) = (   0.1666667   0.2886751   0.0000000), wk =   0.0138889
+k(   50) = (   0.1666667   0.2886751   0.0509160), wk =   0.0277778
+k(   51) = (   0.1666667   0.2886751   0.1018320), wk =   0.0277778
+k(   52) = (   0.1666667   0.2886751  -0.1527479), wk =   0.0138889
+k(   53) = (   0.1666667   0.3849002   0.0000000), wk =   0.0277778
+k(   54) = (   0.1666667   0.3849002   0.0509160), wk =   0.0555556
+k(   55) = (   0.1666667   0.3849002   0.1018320), wk =   0.0555556
+k(   56) = (   0.1666667   0.3849002  -0.1527479), wk =   0.0277778
+k(   57) = (   0.1666667   0.4811252   0.0000000), wk =   0.0277778
+k(   58) = (   0.1666667   0.4811252   0.0509160), wk =   0.0555556
+k(   59) = (   0.1666667   0.4811252   0.1018320), wk =   0.0555556
+k(   60) = (   0.1666667   0.4811252  -0.1527479), wk =   0.0277778
+k(   61) = (   0.1666667   0.5773503   0.0000000), wk =   0.0138889
+k(   62) = (   0.1666667   0.5773503   0.0509160), wk =   0.0277778
+k(   63) = (   0.1666667   0.5773503   0.1018320), wk =   0.0277778
+k(   64) = (   0.1666667   0.5773503  -0.1527479), wk =   0.0138889
+k(   65) = (   0.2500000   0.4330127   0.0000000), wk =   0.0138889
+k(   66) = (   0.2500000   0.4330127   0.0509160), wk =   0.0277778
+k(   67) = (   0.2500000   0.4330127   0.1018320), wk =   0.0277778
+k(   68) = (   0.2500000   0.4330127  -0.1527479), wk =   0.0138889
+k(   69) = (   0.2500000   0.5292377   0.0000000), wk =   0.0277778
+k(   70) = (   0.2500000   0.5292377   0.0509160), wk =   0.0555556
+k(   71) = (   0.2500000   0.5292377   0.1018320), wk =   0.0555556
+k(   72) = (   0.2500000   0.5292377  -0.1527479), wk =   0.0277778
+k(   73) = (   0.3333333   0.5773503   0.0000000), wk =   0.0046296
+k(   74) = (   0.3333333   0.5773503   0.0509160), wk =   0.0092593
+k(   75) = (   0.3333333   0.5773503   0.1018320), wk =   0.0092593
+k(   76) = (   0.3333333   0.5773503  -0.1527479), wk =   0.0046296
+!    total energy              =    -119.57278076 Ry
+estimated scf accuracy    <          6.5E-11 Ry
+convergence has been achieved in  16 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h4k9
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     566.6115 (a.u.)^3
+number of atoms/cell      =            8
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    24
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0082305
+k(    2) = (   0.0000000   0.0000000   0.1018320), wk =   0.0164609
+k(    3) = (   0.0000000   0.1283001   0.0000000), wk =   0.0493827
+k(    4) = (   0.0000000   0.1283001   0.1018320), wk =   0.0987654
+k(    5) = (   0.0000000   0.2566001   0.0000000), wk =   0.0493827
+k(    6) = (   0.0000000   0.2566001   0.1018320), wk =   0.0987654
+k(    7) = (   0.0000000   0.3849002   0.0000000), wk =   0.0493827
+k(    8) = (   0.0000000   0.3849002   0.1018320), wk =   0.0987654
+k(    9) = (   0.0000000   0.5132002   0.0000000), wk =   0.0493827
+k(   10) = (   0.0000000   0.5132002   0.1018320), wk =   0.0987654
+k(   11) = (   0.1111111   0.1924501   0.0000000), wk =   0.0493827
+k(   12) = (   0.1111111   0.1924501   0.1018320), wk =   0.0987654
+k(   13) = (   0.1111111   0.3207501   0.0000000), wk =   0.0987654
+k(   14) = (   0.1111111   0.3207501   0.1018320), wk =   0.1975309
+k(   15) = (   0.1111111   0.4490502   0.0000000), wk =   0.0987654
+k(   16) = (   0.1111111   0.4490502   0.1018320), wk =   0.1975309
+k(   17) = (   0.1111111   0.5773503   0.0000000), wk =   0.0493827
+k(   18) = (   0.1111111   0.5773503   0.1018320), wk =   0.0987654
+k(   19) = (   0.2222222   0.3849002   0.0000000), wk =   0.0493827
+k(   20) = (   0.2222222   0.3849002   0.1018320), wk =   0.0987654
+k(   21) = (   0.2222222   0.5132002   0.0000000), wk =   0.0987654
+k(   22) = (   0.2222222   0.5132002   0.1018320), wk =   0.1975309
+k(   23) = (   0.3333333   0.5773503   0.0000000), wk =   0.0164609
+k(   24) = (   0.3333333   0.5773503   0.1018320), wk =   0.0329218
+!    total energy              =    -119.57272040 Ry
+estimated scf accuracy    <          5.2E-13 Ry
+convergence has been achieved in  17 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h5k12
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=   199
+!    total energy              =    -149.46596263 Ry
+estimated scf accuracy    <          8.8E-12 Ry
+convergence has been achieved in  27 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h5k9
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    50
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0123457
+k(    2) = (   0.0000000   0.0000000  -0.1222785), wk =   0.0123457
+k(    3) = (   0.0000000   0.1283001   0.0090577), wk =   0.0493827
+k(    4) = (   0.0000000   0.1283001  -0.1132209), wk =   0.0493827
+k(    5) = (   0.0000000   0.2566001   0.0181153), wk =   0.0493827
+k(    6) = (   0.0000000   0.2566001  -0.1041632), wk =   0.0493827
+k(    7) = (   0.0000000   0.3849002   0.0271730), wk =   0.0493827
+k(    8) = (   0.0000000   0.3849002  -0.0951055), wk =   0.0493827
+k(    9) = (   0.0000000   0.5132002   0.0362307), wk =   0.0493827
+k(   10) = (   0.0000000   0.5132002  -0.0860478), wk =   0.0493827
+k(   11) = (   0.1111111   0.0641500   0.0181153), wk =   0.0246914
+k(   12) = (   0.1111111   0.0641500  -0.1041632), wk =   0.0246914
+k(   13) = (   0.1111111   0.1924501   0.0271730), wk =   0.0493827
+k(   14) = (   0.1111111   0.1924501  -0.0951055), wk =   0.0493827
+k(   15) = (   0.1111111   0.3207501   0.0362307), wk =   0.0493827
+k(   16) = (   0.1111111   0.3207501  -0.0860478), wk =   0.0493827
+k(   17) = (   0.1111111   0.4490502   0.0452883), wk =   0.0493827
+k(   18) = (   0.1111111   0.4490502  -0.0769902), wk =   0.0493827
+k(   19) = (   0.1111111   0.5773503   0.0543460), wk =   0.0493827
+k(   20) = (   0.1111111   0.5773503  -0.0679325), wk =   0.0493827
+k(   21) = (   0.1111111  -0.4490502  -0.0181153), wk =   0.0493827
+k(   22) = (   0.1111111  -0.4490502  -0.1403939), wk =   0.0493827
+k(   23) = (   0.1111111  -0.3207501  -0.0090577), wk =   0.0493827
+k(   24) = (   0.1111111  -0.3207501  -0.1313362), wk =   0.0493827
+k(   25) = (   0.1111111  -0.1924501   0.0000000), wk =   0.0246914
+k(   26) = (   0.1111111  -0.1924501  -0.1222785), wk =   0.0246914
+k(   27) = (   0.2222222   0.1283001   0.0362307), wk =   0.0246914
+k(   28) = (   0.2222222   0.1283001  -0.0860478), wk =   0.0246914
+k(   29) = (   0.2222222   0.2566001   0.0452883), wk =   0.0493827
+k(   30) = (   0.2222222   0.2566001  -0.0769902), wk =   0.0493827
+k(   31) = (   0.2222222   0.3849002   0.0543460), wk =   0.0493827
+k(   32) = (   0.2222222   0.3849002  -0.0679325), wk =   0.0493827
+k(   33) = (   0.2222222   0.5132002   0.0634037), wk =   0.0493827
+k(   34) = (   0.2222222   0.5132002  -0.0588748), wk =   0.0493827
+k(   35) = (   0.2222222   0.6415003   0.0724613), wk =   0.0493827
+k(   36) = (   0.2222222   0.6415003  -0.0498172), wk =   0.0493827
+k(   37) = (   0.2222222  -0.3849002   0.0000000), wk =   0.0246914
+k(   38) = (   0.2222222  -0.3849002  -0.1222785), wk =   0.0246914
+k(   39) = (   0.3333333   0.1924501   0.0543460), wk =   0.0246914
+k(   40) = (   0.3333333   0.1924501  -0.0679325), wk =   0.0246914
+k(   41) = (   0.3333333   0.3207501   0.0634037), wk =   0.0493827
+k(   42) = (   0.3333333   0.3207501  -0.0588748), wk =   0.0493827
+k(   43) = (   0.3333333   0.4490502   0.0724613), wk =   0.0493827
+k(   44) = (   0.3333333   0.4490502  -0.0498172), wk =   0.0493827
+k(   45) = (   0.3333333   0.5773503   0.0815190), wk =   0.0246914
+k(   46) = (   0.3333333   0.5773503  -0.0407595), wk =   0.0246914
+k(   47) = (   0.4444444   0.2566001   0.0724613), wk =   0.0246914
+k(   48) = (   0.4444444   0.2566001  -0.0498172), wk =   0.0246914
+k(   49) = (   0.4444444   0.3849002   0.0815190), wk =   0.0246914
+k(   50) = (   0.4444444   0.3849002  -0.0407595), wk =   0.0246914
+!    total energy              =    -149.46589250 Ry
+estimated scf accuracy    <          3.8E-11 Ry
+convergence has been achieved in  27 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h6k12
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     849.9969 (a.u.)^3
+number of atoms/cell      =           12
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    57
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0034722
+k(    2) = (   0.0000000   0.0000000   0.0509546), wk =   0.0069444
+k(    3) = (   0.0000000   0.0000000  -0.1019091), wk =   0.0034722
+k(    4) = (   0.0000000   0.0962250   0.0000000), wk =   0.0208333
+k(    5) = (   0.0000000   0.0962250   0.0509546), wk =   0.0416667
+k(    6) = (   0.0000000   0.0962250  -0.1019091), wk =   0.0208333
+k(    7) = (   0.0000000   0.1924501   0.0000000), wk =   0.0208333
+k(    8) = (   0.0000000   0.1924501   0.0509546), wk =   0.0416667
+k(    9) = (   0.0000000   0.1924501  -0.1019091), wk =   0.0208333
+k(   10) = (   0.0000000   0.2886751   0.0000000), wk =   0.0208333
+k(   11) = (   0.0000000   0.2886751   0.0509546), wk =   0.0416667
+k(   12) = (   0.0000000   0.2886751  -0.1019091), wk =   0.0208333
+k(   13) = (   0.0000000   0.3849002   0.0000000), wk =   0.0208333
+k(   14) = (   0.0000000   0.3849002   0.0509546), wk =   0.0416667
+k(   15) = (   0.0000000   0.3849002  -0.1019091), wk =   0.0208333
+k(   16) = (   0.0000000   0.4811252   0.0000000), wk =   0.0208333
+k(   17) = (   0.0000000   0.4811252   0.0509546), wk =   0.0416667
+k(   18) = (   0.0000000   0.4811252  -0.1019091), wk =   0.0208333
+k(   19) = (   0.0000000  -0.5773503   0.0000000), wk =   0.0104167
+k(   20) = (   0.0000000  -0.5773503   0.0509546), wk =   0.0208333
+k(   21) = (   0.0000000  -0.5773503  -0.1019091), wk =   0.0104167
+k(   22) = (   0.0833333   0.1443376   0.0000000), wk =   0.0208333
+k(   23) = (   0.0833333   0.1443376   0.0509546), wk =   0.0416667
+k(   24) = (   0.0833333   0.1443376  -0.1019091), wk =   0.0208333
+k(   25) = (   0.0833333   0.2405626   0.0000000), wk =   0.0416667
+k(   26) = (   0.0833333   0.2405626   0.0509546), wk =   0.0833333
+k(   27) = (   0.0833333   0.2405626  -0.1019091), wk =   0.0416667
+k(   28) = (   0.0833333   0.3367877   0.0000000), wk =   0.0416667
+k(   29) = (   0.0833333   0.3367877   0.0509546), wk =   0.0833333
+k(   30) = (   0.0833333   0.3367877  -0.1019091), wk =   0.0416667
+k(   31) = (   0.0833333   0.4330127   0.0000000), wk =   0.0416667
+k(   32) = (   0.0833333   0.4330127   0.0509546), wk =   0.0833333
+k(   33) = (   0.0833333   0.4330127  -0.1019091), wk =   0.0416667
+k(   34) = (   0.0833333   0.5292377   0.0000000), wk =   0.0416667
+k(   35) = (   0.0833333   0.5292377   0.0509546), wk =   0.0833333
+k(   36) = (   0.0833333   0.5292377  -0.1019091), wk =   0.0416667
+k(   37) = (   0.1666667   0.2886751   0.0000000), wk =   0.0208333
+k(   38) = (   0.1666667   0.2886751   0.0509546), wk =   0.0416667
+k(   39) = (   0.1666667   0.2886751  -0.1019091), wk =   0.0208333
+k(   40) = (   0.1666667   0.3849002   0.0000000), wk =   0.0416667
+k(   41) = (   0.1666667   0.3849002   0.0509546), wk =   0.0833333
+k(   42) = (   0.1666667   0.3849002  -0.1019091), wk =   0.0416667
+k(   43) = (   0.1666667   0.4811252   0.0000000), wk =   0.0416667
+k(   44) = (   0.1666667   0.4811252   0.0509546), wk =   0.0833333
+k(   45) = (   0.1666667   0.4811252  -0.1019091), wk =   0.0416667
+k(   46) = (   0.1666667   0.5773503   0.0000000), wk =   0.0208333
+k(   47) = (   0.1666667   0.5773503   0.0509546), wk =   0.0416667
+k(   48) = (   0.1666667   0.5773503  -0.1019091), wk =   0.0208333
+k(   49) = (   0.2500000   0.4330127   0.0000000), wk =   0.0208333
+k(   50) = (   0.2500000   0.4330127   0.0509546), wk =   0.0416667
+k(   51) = (   0.2500000   0.4330127  -0.1019091), wk =   0.0208333
+k(   52) = (   0.2500000   0.5292377   0.0000000), wk =   0.0416667
+k(   53) = (   0.2500000   0.5292377   0.0509546), wk =   0.0833333
+k(   54) = (   0.2500000   0.5292377  -0.1019091), wk =   0.0416667
+k(   55) = (   0.3333333   0.5773503   0.0000000), wk =   0.0069444
+k(   56) = (   0.3333333   0.5773503   0.0509546), wk =   0.0138889
+k(   57) = (   0.3333333   0.5773503  -0.1019091), wk =   0.0069444
+!    total energy              =    -179.35923031 Ry
+estimated scf accuracy    <          7.9E-11 Ry
+convergence has been achieved in  23 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### h6k9
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     849.9969 (a.u.)^3
+number of atoms/cell      =           12
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    24
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0123457
+k(    2) = (   0.0000000   0.0000000  -0.1019091), wk =   0.0123457
+k(    3) = (   0.0000000   0.1283001   0.0000000), wk =   0.0740741
+k(    4) = (   0.0000000   0.1283001  -0.1019091), wk =   0.0740741
+k(    5) = (   0.0000000   0.2566001   0.0000000), wk =   0.0740741
+k(    6) = (   0.0000000   0.2566001  -0.1019091), wk =   0.0740741
+k(    7) = (   0.0000000   0.3849002   0.0000000), wk =   0.0740741
+k(    8) = (   0.0000000   0.3849002  -0.1019091), wk =   0.0740741
+k(    9) = (   0.0000000   0.5132002   0.0000000), wk =   0.0740741
+k(   10) = (   0.0000000   0.5132002  -0.1019091), wk =   0.0740741
+k(   11) = (   0.1111111   0.1924501   0.0000000), wk =   0.0740741
+k(   12) = (   0.1111111   0.1924501  -0.1019091), wk =   0.0740741
+k(   13) = (   0.1111111   0.3207501   0.0000000), wk =   0.1481481
+k(   14) = (   0.1111111   0.3207501  -0.1019091), wk =   0.1481481
+k(   15) = (   0.1111111   0.4490502   0.0000000), wk =   0.1481481
+k(   16) = (   0.1111111   0.4490502  -0.1019091), wk =   0.1481481
+k(   17) = (   0.1111111   0.5773503   0.0000000), wk =   0.0740741
+k(   18) = (   0.1111111   0.5773503  -0.1019091), wk =   0.0740741
+k(   19) = (   0.2222222   0.3849002   0.0000000), wk =   0.0740741
+k(   20) = (   0.2222222   0.3849002  -0.1019091), wk =   0.0740741
+k(   21) = (   0.2222222   0.5132002   0.0000000), wk =   0.1481481
+k(   22) = (   0.2222222   0.5132002  -0.1019091), wk =   0.1481481
+k(   23) = (   0.3333333   0.5773503   0.0000000), wk =   0.0246914
+k(   24) = (   0.3333333   0.5773503  -0.1019091), wk =   0.0246914
+!    total energy              =    -179.35914200 Ry
+estimated scf accuracy    <          2.2E-11 Ry
+convergence has been achieved in  20 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### match
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =    1558.1498 (a.u.)^3
+number of atoms/cell      =           22
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    25
+k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0246914
+k(    2) = (   0.0000000   0.1283001   0.0041307), wk =   0.0987654
+k(    3) = (   0.0000000   0.2566001   0.0082614), wk =   0.0987654
+k(    4) = (   0.0000000   0.3849002   0.0123922), wk =   0.0987654
+k(    5) = (   0.0000000   0.5132002   0.0165229), wk =   0.0987654
+k(    6) = (   0.1111111   0.0641500   0.0082614), wk =   0.0493827
+k(    7) = (   0.1111111   0.1924501   0.0123922), wk =   0.0987654
+k(    8) = (   0.1111111   0.3207501   0.0165229), wk =   0.0987654
+k(    9) = (   0.1111111   0.4490502   0.0206536), wk =   0.0987654
+k(   10) = (   0.1111111   0.5773503   0.0247843), wk =   0.0987654
+k(   11) = (   0.1111111  -0.4490502  -0.0082614), wk =   0.0987654
+k(   12) = (   0.1111111  -0.3207501  -0.0041307), wk =   0.0987654
+k(   13) = (   0.1111111  -0.1924501  -0.0000000), wk =   0.0493827
+k(   14) = (   0.2222222   0.1283001   0.0165229), wk =   0.0493827
+k(   15) = (   0.2222222   0.2566001   0.0206536), wk =   0.0987654
+k(   16) = (   0.2222222   0.3849002   0.0247843), wk =   0.0987654
+k(   17) = (   0.2222222   0.5132002   0.0289150), wk =   0.0987654
+k(   18) = (   0.2222222   0.6415003   0.0330457), wk =   0.0987654
+k(   19) = (   0.2222222  -0.3849002  -0.0000000), wk =   0.0493827
+k(   20) = (   0.3333333   0.1924501   0.0247843), wk =   0.0493827
+k(   21) = (   0.3333333   0.3207501   0.0289150), wk =   0.0987654
+k(   22) = (   0.3333333   0.4490502   0.0330457), wk =   0.0987654
+k(   23) = (   0.3333333   0.5773503   0.0371765), wk =   0.0493827
+k(   24) = (   0.4444444   0.2566001   0.0330457), wk =   0.0493827
+k(   25) = (   0.4444444   0.3849002   0.0371765), wk =   0.0493827
+!    total energy              =    -328.82477160 Ry
+estimated scf accuracy    <          4.1E-11 Ry
+convergence has been achieved in  24 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### mp04
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    10
+k(    1) = (   0.0000000   0.0000000   0.0305696), wk =   0.0625000
+k(    2) = (   0.0000000   0.0000000   0.0917089), wk =   0.0625000
+k(    3) = (   0.0000000   0.2886751   0.0509494), wk =   0.1875000
+k(    4) = (   0.0000000   0.2886751   0.1120886), wk =   0.1875000
+k(    5) = (   0.0000000   0.2886751  -0.0713291), wk =   0.1875000
+k(    6) = (   0.0000000   0.2886751  -0.0101899), wk =   0.1875000
+k(    7) = (   0.0000000  -0.5773503  -0.0101899), wk =   0.1875000
+k(    8) = (   0.0000000  -0.5773503   0.0509494), wk =   0.1875000
+k(    9) = (   0.2500000   0.4330127   0.0917089), wk =   0.3750000
+k(   10) = (   0.2500000   0.4330127  -0.0305696), wk =   0.3750000
+!    total energy              =    -149.44269745 Ry
+estimated scf accuracy    <          8.2E-12 Ry
+convergence has been achieved in  21 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+
+### mp06
+Program PWSCF v.7.6
+Exchange-correlation= PBE
+unit-cell volume          =     708.3206 (a.u.)^3
+number of atoms/cell      =           10
+kinetic-energy cutoff     =      45.0000  Ry
+charge density cutoff     =     360.0000  Ry
+scf convergence threshold =      1.0E-10
+Exchange-correlation= PBE
+MD5 check sum: 0b0bb1205258b0d07b9f9672cf965d36
+MD5 check sum: 5d2aebdfa2cae82b50a7e79e9516da0f
+number of k points=    28
+k(    1) = (   0.0000000   0.0000000   0.0203798), wk =   0.0185185
+k(    2) = (   0.0000000   0.0000000   0.0611393), wk =   0.0185185
+k(    3) = (   0.0000000   0.0000000   0.1018988), wk =   0.0185185
+k(    4) = (   0.0000000   0.1924501   0.0339663), wk =   0.0555556
+k(    5) = (   0.0000000   0.1924501   0.0747258), wk =   0.0555556
+k(    6) = (   0.0000000   0.1924501   0.1154853), wk =   0.0555556
+k(    7) = (   0.0000000   0.1924501  -0.0883123), wk =   0.0555556
+k(    8) = (   0.0000000   0.1924501  -0.0475528), wk =   0.0555556
+k(    9) = (   0.0000000   0.1924501  -0.0067933), wk =   0.0555556
+k(   10) = (   0.0000000   0.3849002   0.0475528), wk =   0.0555556
+k(   11) = (   0.0000000   0.3849002   0.0883123), wk =   0.0555556
+k(   12) = (   0.0000000   0.3849002   0.1290718), wk =   0.0555556
+k(   13) = (   0.0000000   0.3849002  -0.0747258), wk =   0.0555556
+k(   14) = (   0.0000000   0.3849002  -0.0339663), wk =   0.0555556
+k(   15) = (   0.0000000   0.3849002   0.0067933), wk =   0.0555556
+k(   16) = (   0.0000000  -0.5773503  -0.0203798), wk =   0.0555556
+k(   17) = (   0.0000000  -0.5773503   0.0203798), wk =   0.0555556
+k(   18) = (   0.0000000  -0.5773503   0.0611393), wk =   0.0555556
+k(   19) = (   0.1666667   0.2886751   0.0611393), wk =   0.1111111
+k(   20) = (   0.1666667   0.2886751   0.1018988), wk =   0.1111111
+k(   21) = (   0.1666667   0.2886751  -0.0203798), wk =   0.1111111
+k(   22) = (   0.1666667   0.4811252   0.0747258), wk =   0.1111111
+k(   23) = (   0.1666667   0.4811252   0.1154853), wk =   0.1111111
+k(   24) = (   0.1666667   0.4811252   0.1562448), wk =   0.1111111
+k(   25) = (   0.1666667   0.4811252  -0.0475528), wk =   0.1111111
+k(   26) = (   0.1666667   0.4811252  -0.0067933), wk =   0.1111111
+k(   27) = (   0.1666667   0.4811252   0.0339663), wk =   0.1111111
+k(   28) = (   0.3333333   0.5773503   0.1018988), wk =   0.1111111
+!    total energy              =    -149.46398424 Ry
+estimated scf accuracy    <          3.0E-12 Ry
+convergence has been achieved in  24 iterations
+JOB DONE.
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG
