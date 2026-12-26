@@ -11,7 +11,7 @@ I compared two SiC polytypes with 4H (mp-11714) and 6H (mp-7631). For each targe
 | mp-624397 (33R) | +31.557 | +31.429 | +0.187 | +0.189 |
 | mp-11713 (15R) | +2.800 | +2.649 | +0.053 | +0.058 |
 
-The archived GGA meshes are 9×9×3 for 4H, 9×9×2 for 6H and 4×4×4 for rhombohedral mp-624397. My concern is whether the in-plane sampling is consistent across these polytypes. In terms of the shortest real-space superlattice vector implied by the mesh (r_min in [Wisesa et al., 2016](https://doi.org/10.1103/PhysRevB.93.155109)), this is 12.39 Å for mp-624397, compared with 27.85 Å for 4H and 6H.
+The archived GGA meshes are 9×9×3 for 4H, 9×9×2 for 6H, 6×6×6 for 15R and 4×4×4 for rhombohedral mp-624397. My concern is whether the in-plane sampling is consistent across these polytypes. In terms of the shortest real-space superlattice vector implied by the mesh (r_min in [Wisesa et al., 2016](https://doi.org/10.1103/PhysRevB.93.155109)), this is 12.39 Å for mp-624397, compared with 27.85 Å for 4H and 6H.
 
 The 4H and 6H weights are 2/11 and 9/11 for 33R, and 2/5 and 3/5 for 15R. I used Quantum ESPRESSO (QE) with PBE and fixed MP geometries. Changing only the sampling of mp-624397 from 4×4×4 to 9×9×1 lowered its energy by 31.243 meV/atom. This change also shifted the grid to Γ centering. In a separate 15R test starting at 4×4×4, doubling the axial divisions changed the energy by less than 0.001 meV/atom, while doubling both in-plane divisions lowered it by 31.36 meV/atom.
 
