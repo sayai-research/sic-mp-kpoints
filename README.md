@@ -28,7 +28,7 @@ Expect the last line to read `PASS: all checks completed`. This reads the stored
 
 ## Grid mapping and signs
 
-E is energy per atom. Use D = E(target) − E(4H) − w [E(6H) − E(4H)], with w = 9/11 for mp-624397 and 3/5 for 15R. The last three integers on each input grid line specify half-grid shifts. The rhombohedral targets are represented in transformed bases, so original shifts 111 become 001. Mesh divisions are comparable in plane, without implying identical k-point sets.
+E is energy per atom. Use D = E(target) − E(4H) − w [E(6H) − E(4H)], with w = 9/11 for mp-624397 and 3/5 for 15R. The last three integers on each input grid line specify half-grid shifts. The rhombohedral targets are represented in transformed bases, so original shifts 111 become 001. For mp-624397, with the MP primitive vectors a, b, c as stored in [three.json](data/three.json), the QE inputs use a1' = a − c, a2' = b − a and a3' = c. This integer change of basis has determinant 1, so an N×N×N mesh is the same k-point set in either basis. a1' and a2' are the hexagonal in-plane vectors (3.098 Å, 120° apart), so the first two mesh divisions sample the basal plane. The 15R inputs use a cell of the same form. Mesh divisions are comparable in plane, without implying identical k-point sets.
 
 | Target | Archived mesh test | In-plane 9 | In-plane 12 |
 |---|---|---|---|
